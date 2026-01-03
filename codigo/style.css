@@ -1,0 +1,60 @@
+@charset "UTF-8";
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+:root{
+    --cordia:#9dd6ee;
+    --cortarde:#e49574;
+    --cornoite:#335676;
+    --fonte-da-hora:"Bebas Neue", sans-serif;
+    
+}
+body{
+    text-align: center;
+    background-color: rgba(125, 233, 157, 0.781);
+    margin: auto;
+    min-width: 300px;
+    max-width: 1000px;
+    padding: 20px;
+}
+#saudacao{
+    margin: 0%;
+    padding: 0%;
+}
+#principall{
+    background-color: white;
+    min-width: 300px;
+    max-width: 1000px;
+    transition: background-color 1s ease;
+}
+
+    
+
+#texto{
+    font-family: var(--fonte-da-hora);
+    font-weight: 400;
+    font-style: normal;
+    margin-bottom: -10px;
+
+}
+#diminuir{
+    margin-top: -10;
+}
+#secao{
+    margin:25px 100px 25px 100px ;
+    padding-top: 10px;
+    border-radius: 15px;
+    box-shadow:3px 3px 8px rgba(0, 0, 0, 0.185) ;
+}
+#ima{
+    margin: 0%;
+    padding: 0%;
+}
+.fade {
+    opacity: 0;
+    animation: fadeIn 1.2s ease-in forwards;
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+    }
+}
